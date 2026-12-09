@@ -14,3 +14,10 @@
 .fp-gallery ul { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; list-style: none; padding: 0; margin: 0 0 1.5rem; }
 .fp-gallery li a { text-decoration: underline; text-underline-offset: .2em; }
 .fp-gallery .canvas-gallery { margin-bottom: 2rem; }
+
+.fp-privacy article { max-width: 68ch; margin: 2rem auto 4rem; }
+.fp-privacy article h1 { font-size: clamp(2.2rem, 5vw, 4rem); }
+.fp-privacy article h2 { margin: 2rem 0 .5rem; font-size: 1.35rem; }
+.fp-privacy article p + p { margin-top: .85rem; }
+.fp-privacy article p:not(.meta) { line-height: 1.65; }
+.fp-privacy article a { text-decoration: underline; text-underline-offset: .15em; }
