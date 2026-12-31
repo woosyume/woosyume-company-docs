@@ -309,6 +309,7 @@ footer {
 .work-catalog { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .play-collection .card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 4%; }
 .play-collection .card-copy { padding-top: 0; }
+.play-collection .card + .card { margin-top: clamp(44px,5.6vw,78px); }
 .deck-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem 3rem; }
 .deck-groups h3 { font: 500 1.65rem var(--serif); margin-bottom: .75rem; }
 .talks ul { list-style: none; padding: 0; margin: 0; }
