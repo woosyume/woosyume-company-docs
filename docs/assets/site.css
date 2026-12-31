@@ -126,6 +126,7 @@ nav a:hover, .text-link:hover, .back:hover { color: var(--rust); }
 .key-teacherpalette { --key-light: #fefcf3; --key: #e9e6d7; --key-edge: #d6d3c5; --key-base: #aba48d; color: #33332d; }
 .key-qredirect { --key-light: #4e534f; --key: #373c38; --key-edge: #444942; --key-base: #252721; color: #fbfaf1; }
 .key-jikyuchan { --key-light: #f2d394; --key: #e8bd74; --key-edge: #d7b676; --key-base: #a48145; color: #453620; }
+.key-journeypin { --key-light: #f9a06a; --key: #ee7c3f; --key-edge: #dc6d33; --key-base: #a34a1e; color: #3a1a0a; }
 .key-fingerpad { --key-light: #e1d6f3; --key: #cabade; --key-edge: #bcacce; --key-base: #8d809a; color: #3f304f; }
 .panel-bottom { padding: 1.9em .95em 0; }
 .machine-note { font-size: max(.62rem, 1.55em); letter-spacing: .13em; color: #555548; }
@@ -317,4 +318,15 @@ footer {
 .studio-note + .canvas-gallery { margin-top: 35px; }
 @media (max-width: 650px) {
   .play-collection .card { grid-template-columns: 1fr; gap: 17px; }
+}
+
+/* Marks an app that is still being built. */
+.status { display: inline-block; margin-left: .4em; padding: .12em .6em; border: 1px solid currentColor; border-radius: 4px; color: var(--rust); font-weight: 650; white-space: nowrap; }
+.status-note { margin-top: 16px; padding-left: 14px; border-left: 2px solid var(--rust); color: var(--muted); font-size: .96rem; line-height: 1.55; max-width: 44ch; }
+.phone-gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; margin-bottom: 55px; }
+.phone-gallery a { display: block; padding: 28px 16px; border-radius: 10px; background: #ffe6ae url(images/pop-paper.webp) center / cover; cursor: zoom-in; }
+.phone-gallery img { width: min(100%, 250px); height: auto; aspect-ratio: 500 / 1087; object-fit: cover; margin: auto; border-radius: 26px; box-shadow: 0 8px 20px #3c332333; }
+.phone-gallery figcaption { margin-top: 12px; color: var(--muted); font-size: .93rem; }
+@media (max-width: 700px) {
+  .phone-gallery { grid-template-columns: minmax(0,1fr); }
 }
